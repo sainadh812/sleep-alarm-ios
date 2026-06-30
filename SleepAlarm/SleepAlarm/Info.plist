@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSHealthShareUsageDescription</key>
+    <string>SleepAlarm reads your Apple Watch sleep data to automatically detect when you fall asleep and schedule a wake-up alarm after your target sleep duration.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>SleepAlarm does not write health data.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>fetch</string>
+    </array>
+</dict>
+</plist>
